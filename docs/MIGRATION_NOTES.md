@@ -1,3 +1,6 @@
+> **Document historique — ne pas appliquer tel quel.**  
+> Ces notes décrivent la phase de migration depuis les transports UDP. Elles contiennent désormais des recommandations explicitement abandonnées : fallback UDP par consumer, channels préfixés par un pseudonyme (chaos.*) et résolution orientée displayName. Pour l'architecture actuelle, consulter [DECISIONS.md](DECISIONS.md), [REQUIREMENTS.md](REQUIREMENTS.md) et [ARCHITECTURE.md](ARCHITECTURE.md).
+
 # Migration Notes For My Mods
 
 These notes describe how my current STR-based mods can move from their own UDP
