@@ -1,8 +1,17 @@
 build/
 out/
 dist/
+.build/
+.package/
+vcpkg_installed/
 .vs/
 .vscode/
+.codex/
+.chatgpt/
+.env
+.env.*
+!.env.example
+CMakeUserPresets.json
 *.user
 *.suo
 *.obj
