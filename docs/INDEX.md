@@ -17,6 +17,7 @@ Ce fichier est le point d'entrée de navigation. Un agent doit commencer par AGE
 | [DEVELOPMENT.md](DEVELOPMENT.md) | Mise en place, build, debug et packaging | Pour configurer une machine ou builder |
 | [TESTING.md](TESTING.md) | Stratégie et matrice de tests | Avant validation/publication |
 | [../CHANGELOG.md](../CHANGELOG.md) | Historique reconstructible | Pour comprendre l'évolution des versions |
+| [HISTORICAL_README.md](HISTORICAL_README.md) | Archive intégrale du README pré-restructuration de la branche | Archéologie et détails historiques |
 | [FOMOD.md](FOMOD.md) | Installation FOMOD multi-runtime | Packaging/installation |
 | [OFFICIAL_STR_CHAT_TUNNEL.md](OFFICIAL_STR_CHAT_TUNNEL.md) | Conception du transport par le chat STR officiel | Maintenance du bridge |
 | [STR_INTERNAL_CONNECTION.md](STR_INTERNAL_CONNECTION.md) | Notes internes sur la connexion STR | Reverse engineering / bridge |
